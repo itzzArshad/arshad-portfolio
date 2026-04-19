@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu, X, Terminal, Cpu, Activity } from 'lucide-react';
 
 const navLinks = [
@@ -58,6 +59,13 @@ const Navbar: React.FC = () => {
                     {link.name}
                 </a>
                 ))}
+                <Link
+                  to="/prep"
+                  className="font-mono text-sm text-emerald-400 hover:text-emerald-300 transition-colors relative group"
+                >
+                  <span className="text-emerald-300 opacity-0 group-hover:opacity-100 transition-opacity absolute -left-3">&gt;</span>
+                  _prep ☕
+                </Link>
             </div>
             
             <div className="h-6 w-px bg-slate-800 mx-4"></div>
@@ -94,6 +102,13 @@ const Navbar: React.FC = () => {
                 {link.name}
               </a>
             ))}
+            <Link
+              to="/prep"
+              onClick={() => setIsOpen(false)}
+              className="block px-3 py-4 font-mono text-base text-emerald-400 hover:text-emerald-300 hover:bg-emerald-900/20 rounded-sm border-l-2 border-emerald-500/40 hover:border-emerald-400 transition-all"
+            >
+              _prep ☕
+            </Link>
           </div>
         </div>
       )}
