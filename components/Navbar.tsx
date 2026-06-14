@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Menu, X, Terminal, Cpu, Activity } from 'lucide-react';
+import { Menu, X, Terminal } from 'lucide-react';
 
 const navLinks = [
   { name: '_about', href: '#about' },
@@ -66,6 +66,20 @@ const Navbar: React.FC = () => {
                   <span className="text-emerald-300 opacity-0 group-hover:opacity-100 transition-opacity absolute -left-3">&gt;</span>
                   _prep ☕
                 </Link>
+                <Link
+                  to="/"
+                  className="font-mono text-sm text-cyan-400 hover:text-cyan-300 transition-colors relative group"
+                >
+                  <span className="text-cyan-300 opacity-0 group-hover:opacity-100 transition-opacity absolute -left-3">&gt;</span>
+                  _hub 🏠
+                </Link>
+                <Link
+                  to="/game"
+                  className="font-mono text-sm text-pink-400 hover:text-pink-300 transition-colors relative group"
+                >
+                  <span className="text-pink-300 opacity-0 group-hover:opacity-100 transition-opacity absolute -left-3">&gt;</span>
+                  _game 🎮
+                </Link>
             </div>
             
             <div className="h-6 w-px bg-slate-800 mx-4"></div>
@@ -108,6 +122,20 @@ const Navbar: React.FC = () => {
               className="block px-3 py-4 font-mono text-base text-emerald-400 hover:text-emerald-300 hover:bg-emerald-900/20 rounded-sm border-l-2 border-emerald-500/40 hover:border-emerald-400 transition-all"
             >
               _prep ☕
+            </Link>
+            <Link
+              to="/"
+              onClick={() => setIsOpen(false)}
+              className="block px-3 py-4 font-mono text-base text-cyan-400 hover:text-cyan-300 hover:bg-cyan-900/20 rounded-sm border-l-2 border-cyan-500/40 hover:border-cyan-400 transition-all"
+            >
+              _hub 🏠
+            </Link>
+            <Link
+              to="/game"
+              onClick={() => setIsOpen(false)}
+              className="block px-3 py-4 font-mono text-base text-pink-400 hover:text-pink-300 hover:bg-pink-900/20 rounded-sm border-l-2 border-pink-500/40 hover:border-pink-400 transition-all"
+            >
+              _game 🎮
             </Link>
           </div>
         </div>
